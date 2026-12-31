@@ -1,4 +1,4 @@
-# Rish & Ivan: Night at the Dino Museum
+# Rish & Ivan: Locked in the Dino Museum
 
 A page-turning web comic. On a computer the pages sit side by side like a real book and flip in 3D; on a phone it shows one page at a time. Click a page, tap the starburst buttons, swipe, or use the ← → keys. Every page turn pops a comic sound effect.
 

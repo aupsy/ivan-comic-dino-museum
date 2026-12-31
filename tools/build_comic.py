@@ -82,7 +82,7 @@ def write_manifest(manifest: dict, title: str) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("src", type=Path, help="folder with ivan_comic_NN images")
-    ap.add_argument("--title", default="Rish & Ivan: Night at the Dino Museum")
+    ap.add_argument("--title", default="Rish & Ivan: Locked in the Dino Museum")
     ap.add_argument("--back-cover", dest="back", action=argparse.BooleanOptionalAction, default=True)
     args = ap.parse_args()
 
